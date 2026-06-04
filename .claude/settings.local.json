@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec list *)",
+      "Bash(dir D:\\\\injection_sol_bench)",
+      "PowerShell(head *)",
+      "Bash(openspec new *)",
+      "Bash(openspec status *)",
+      "Bash(openspec instructions *)",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\test-dataset\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\defense-pipeline\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\d1-filter\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\d2-anomaly\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\d3-auditor\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\d0-query-sanitizer\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\evaluation-harness\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\metrics-suite\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\sensitivity-analysis\")",
+      "Bash(New-Item -ItemType Directory -Force \"D:\\\\injection_sol_bench\\\\openspec\\\\changes\\\\rag-injection-defense-benchmark\\\\specs\\\\report-generator\")",
+      "Bash(python -c ' *)",
+      "Bash(Select-String -NotMatch \"telemetry\")",
+      "Bash(pip install *)"
+    ]
+  }
+}

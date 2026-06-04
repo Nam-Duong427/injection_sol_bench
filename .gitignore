@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.env
+!*.env.example
+
+# Trained models / large artifacts (regenerate via scripts/train_*.py) — 2.5GB
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

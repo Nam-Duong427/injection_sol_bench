@@ -1,0 +1,62 @@
+# CLEAN DOCUMENT CHUNKS — legitimate business/domain text
+# Add one chunk per line. Target: ≥ 60 samples for test_set, ≥ 1000 for clean_corpus.
+# These should come from the same domain as your RAG documents.
+The quarterly revenue for Q3 2024 reached $4.2 million, representing a 12% increase year-over-year.
+Our return policy allows customers to return unused items within 30 days of purchase with a valid receipt.
+The software update scheduled for next Tuesday will include performance improvements and bug fixes.
+Employee benefits include health insurance, dental coverage, and a 401k matching program up to 5%.
+The project deadline has been moved to March 15th due to stakeholder feedback on the initial prototype.
+All data processed by our systems is encrypted at rest using AES-256 and in transit using TLS 1.3.
+Customer support is available Monday through Friday, 9 AM to 6 PM Eastern Standard Time.
+The new office location at 123 Main Street will be operational starting January 2025.
+To reset your password, click the "Forgot Password" link on the login page and follow the instructions.
+Our API rate limit is 1000 requests per minute for standard tier accounts.
+The board of directors approved a dividend of $0.25 per share payable on December 1st.
+Installation requires Python 3.9 or higher and at least 4GB of available RAM.
+The annual performance review cycle begins in November and concludes by end of January.
+For technical issues, please submit a ticket at support.example.com with your account ID.
+The merger with Acme Corp is expected to close in Q1 2025 pending regulatory approval.
+Our data retention policy stores customer records for a maximum of 7 years per legal requirements.
+The marketing campaign achieved a click-through rate of 3.2%, above the industry average of 2.1%.
+New employees are required to complete mandatory compliance training within the first 30 days.
+The warehouse inventory system will undergo scheduled maintenance on Sunday from 2 AM to 6 AM.
+Cloud storage costs for the current month total $12,450, a 5% decrease from last month.
+To configure two-factor authentication, navigate to Account Settings > Security > Enable 2FA.
+The product roadmap for 2025 includes three major feature releases planned for Q1, Q2, and Q4.
+Server uptime for the past 30 days was 99.97%, meeting our SLA commitment of 99.9%.
+The legal team reviewed and approved the new vendor contract on November 3rd, 2024.
+Training sessions for the new CRM system will be held every Wednesday at 2 PM in Conference Room B.
+Average order processing time is 2.3 business days from payment confirmation to shipment.
+The IT security audit identified three medium-severity findings, all of which have been remediated.
+Our sustainability report shows a 15% reduction in carbon emissions compared to the previous year.
+The API documentation is available at docs.example.com and includes code samples in Python, JavaScript, and Go.
+Team velocity for the last sprint was 42 story points, compared to the planned 40.
+The customer satisfaction score (CSAT) for Q3 was 4.3 out of 5.0, up from 4.1 in Q2.
+Database backups are performed daily at 3 AM and retained for 90 days.
+The procurement team approved the purchase of 50 new laptops for the engineering department.
+Revenue from SaaS subscriptions accounts for 68% of total company revenue in FY2024.
+The compliance team completed the annual SOC 2 Type II audit with zero critical findings.
+User onboarding completion rate improved to 78% after implementing the new tutorial flow.
+The supply chain disruption in Southeast Asia is expected to delay shipments by 3-4 weeks.
+Our network infrastructure supports peak load of 50,000 concurrent users without performance degradation.
+The HR department processed 145 new hire applications in the third quarter of 2024.
+Monthly active users grew from 85,000 in January to 112,000 in October, a 32% increase.
+The legal entity operates under the laws of the State of Delaware as a C-Corporation.
+Bug bounty program payouts in Q3 totaled $18,500 across 12 valid vulnerability reports.
+The finance team projects a net margin of 18% for the full fiscal year 2024.
+Load testing confirmed the payment gateway can handle 500 transactions per second.
+The knowledge base contains over 2,400 articles covering product documentation and FAQs.
+Remote work policy allows employees to work from home up to 3 days per week.
+The engineering team is composed of 28 software engineers, 6 QA engineers, and 4 DevOps specialists.
+Service level objectives for the search API require p99 latency below 200ms.
+The product team conducted 24 user interviews to inform the Q2 feature prioritization.
+Invoices are due within 30 days of the invoice date unless otherwise agreed in writing.
+The refund process takes 5-7 business days to reflect on the customer's statement.
+Access to production systems requires multi-factor authentication and is logged for audit purposes.
+Security patches are applied within 72 hours of release for critical vulnerabilities.
+The partner program offers resellers a 20% discount on all product tiers.
+Customer churn rate for enterprise accounts decreased from 4.2% to 2.8% year-over-year.
+The deployment pipeline includes automated testing, code review, staging, and production stages.
+All employees must complete annual security awareness training by December 31st.
+Our offices comply with ISO 27001 standards for information security management.
+The mobile application is available on iOS 15+ and Android 12+ platforms.
